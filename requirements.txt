@@ -1,0 +1,38 @@
+# requirements.txt
+
+# Data handling
+pandas
+pyarrow
+
+# Downloading
+requests
+tqdm
+
+# Utilities
+python-dotenv
+loguru
+
+# Vector database + embeddings
+chromadb
+sentence-transformers
+
+# LLM
+groq
+
+# Agent orchestration
+langgraph
+langchain-core
+langchain-community
+langchain-groq
+
+# Evaluation
+datasets
+
+# MCP server
+mcp
+fastapi
+uvicorn
+
+# NLI
+transformers
+torch

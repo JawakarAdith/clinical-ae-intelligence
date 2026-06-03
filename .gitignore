@@ -1,0 +1,33 @@
+# Data — too large for GitHub
+data/
+
+# Secrets
+.env
+claude_desktop_config.json
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+*.egg
+
+# MLflow
+mlruns/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Chunks — recreatable from parquet
+data/chunks/
